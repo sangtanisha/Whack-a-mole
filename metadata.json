@@ -1,0 +1,8 @@
+{
+  "name": "Punch Pals: AR Whack-A-Mole",
+  "description": "An augmented-reality Whack-A-Mole style mini-game where you use your physical fist to bop cute plush animals.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
